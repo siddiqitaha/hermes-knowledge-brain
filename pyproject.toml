@@ -1,0 +1,20 @@
+[project]
+name = "hermes-brain"
+version = "0.1.0"
+description = "A model-agnostic memory substrate for AI agents: knowledge graph + recall/remember/reason."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []   # core runs on the standard library only
+
+[project.optional-dependencies]
+api = ["flask>=3.0"]
+
+[project.scripts]
+hermes = "hermes.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["hermes"]
